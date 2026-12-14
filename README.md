@@ -312,6 +312,7 @@ Set `model` to an API model ID to select a specific model. Availability depends 
 
 | Provider | Model | API model ID |
 | --- | --- | --- |
+| OpenAI | [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) | `gpt-6.3-astra` |
 | OpenAI | [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | `gpt-6.2-astra` |
 | OpenAI | [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | `gpt-6.2-sol` |
 | Google | [Gemini 3.5 Flash-Lite](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite) | `gemini-3.5-flash-lite` |
